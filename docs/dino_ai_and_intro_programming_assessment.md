@@ -4,6 +4,7 @@
 - original notebook copied to `notebooks/original/dino_ai_and_intro_programming_original.ipynb`
 - basic programming exercises such as lap-time ranking and tic-tac-toe
 - exploratory notes and a small decision-tree experiment for the Chrome Dino game using simulated states
+- duplicate source `Trabalho  Analise preditiva 2025` reviewed as the same notebook content stored without an `.ipynb` extension
 
 ## Technical assessment
 - the notebook mixes unrelated topics, which makes it better suited to an experiments collection than to a focused project repository

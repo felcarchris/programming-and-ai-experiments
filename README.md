@@ -11,6 +11,9 @@ This repository groups small exploratory notebooks that mix introductory program
 ## Current contents
 - `Copy of Untitled1.ipynb` -> preserved as `notebooks/original/dino_ai_and_intro_programming_original.ipynb`
 
+## Source notes
+- `Trabalho  Analise preditiva 2025` was reviewed and identified as an extensionless duplicate of the same Dino notebook content, so it is documented through the canonical preserved copy above
+
 ## Positioning
 Materials here are presented as exploratory experiments. A notebook should move into a dedicated repository only
 when it has clearer scope, cleaner structure and reproducible execution.
