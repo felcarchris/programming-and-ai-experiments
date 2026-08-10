@@ -9,6 +9,11 @@ __pycache__/
 .venv/
 venv/
 env/
+.mplconfig/
+
+# Generated outputs
+reports/figures/*
+!reports/figures/.gitkeep
 
 # OS files
 .DS_Store

@@ -22,8 +22,18 @@ when it has clearer scope, cleaner structure and reproducible execution.
 ```text
 programming-and-ai-experiments/
 |-- README.md
+|-- requirements.txt
 |-- .gitignore
+|-- src/
+|   `-- experiment_cases.py
+|-- tests/
+|   `-- test_experiment_cases.py
+|-- scripts/
+|   |-- bootstrap_data.py
+|   |-- rebuild_notebooks.py
+|   `-- validate_notebook.py
 |-- notebooks/
+|   `-- programming_and_ai_experiments_case_study.ipynb
 |   `-- original/
 |       `-- dino_ai_and_intro_programming_original.ipynb
 |-- docs/
@@ -41,3 +51,18 @@ programming-and-ai-experiments/
 - keep mixed exploratory notebooks here when they combine notes, heuristics and partial implementations
 - preserve original notebook context before attempting cleanup
 - document scope limitations clearly so experiments are not oversold as finished systems
+
+## Rebuilt notebook
+
+This repository now includes one rebuilt notebook that executes locally:
+
+- `notebooks/programming_and_ai_experiments_case_study.ipynb`
+
+Validation commands:
+
+```bash
+python scripts/bootstrap_data.py
+python scripts/rebuild_notebooks.py
+pytest
+python scripts/validate_notebook.py notebooks/programming_and_ai_experiments_case_study.ipynb
+```
